@@ -1,0 +1,11 @@
+# NTLMv2 – Client / Server
+
+Il est 23h, et je me suis dit : tiens, pourquoi ne pas essayer de refaire NTLMv2 en JavaScript avec un client et un serveur qui communiquent via une API REST ?
+
+Le but est surtout de comprendre comment fonctionne NTLMv2 en le reconstruisant moi-même, étape par étape: challenge, hash, HMAC et authentification.
+
+Le projet est encore en cours, je mettrai à jour le repo dès que j'aurai le temps et que j'avancerai dessus
+
+**Stack :** Node.js& Express & Crypto & REST API
+
+*Projet perso à but pédagogique.*
